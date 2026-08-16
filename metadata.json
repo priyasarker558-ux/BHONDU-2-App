@@ -1,0 +1,7 @@
+{
+  "name": "BHONDU",
+  "description": "A complete modern social networking platform with feed, stories, reels, messaging, groups, pages, events, marketplace, live streaming, creator mode, ads manager, and original BHONDU branding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
